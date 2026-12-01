@@ -1,5 +1,11 @@
 # Neo4j DWH Connector
 
+## ⚠️ Deprecation notice ⚠️
+
+> This repository is no longer maintained.
+>
+> Please rely on https://github.com/neo4j/neo4j-spark-connector/ instead.
+
 This repository contains the Neo4j Data Warehouse Connector for Apache Spark.
 
 # Goal
